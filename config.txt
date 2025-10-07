@@ -1,0 +1,4 @@
+git config --global user.name marcelo022
+git config --global user.email mcfilho020209@gmail.com
+
+Abrir terminal: ctrl + '
